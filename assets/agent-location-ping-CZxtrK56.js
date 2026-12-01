@@ -1,0 +1,1 @@
+import{r,a as t}from"./index-BGKfxyqa.js";async function e(o="hourly"){try{const a=await r();return!a.ok||!a.coords?{ok:!1,reason:a.reason||"unavailable"}:{ok:!0,...await t("agent_location_ping",{lat:a.coords.lat,lng:a.coords.lng,accuracy:a.coords.accuracy,source:o,client_time:a.coords.client_time})}}catch{return{ok:!1,reason:"error"}}}export{e as pingAgentLocation};
