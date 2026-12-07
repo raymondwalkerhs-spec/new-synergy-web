@@ -14,13 +14,17 @@
           var t = localStorage.getItem('insource-theme') || localStorage.getItem('insource.theme') || 'insource';
           document.documentElement.setAttribute('data-theme', t);
           document.documentElement.setAttribute('data-insource-theme', t);
+          var ui = localStorage.getItem('insource-ui');
+          if (ui !== 'classic' && ui !== 'modern') ui = 'modern';
+          document.documentElement.setAttribute('data-ui', ui);
         } catch (e) {
           document.documentElement.setAttribute('data-theme', 'insource');
+          document.documentElement.setAttribute('data-ui', 'modern');
         }
       })();
     </script>
-    <script type="module" crossorigin src="/assets/index-CDfFGdQ6.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Drrj2LTj.css">
+    <script type="module" crossorigin src="/assets/index-hmaW70Ob.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Bb_2mseH.css">
   </head>
   <body>
     <div id="root"></div>
