@@ -1,8 +1,6 @@
 {
-  "buildId": "0.1.0-20261203223550-20261209004238",
-  "builtAt": "2026-12-09T09:15:54Z",
-  "brand": "New Synergy",
-  "note": "Hotfix: unique helper names (site was down); SDR no-phone blink off; TL board",
-  "bundle": "index-79d5fa57.js",
-  "built_at": "2026-12-09T09:41:34Z"
+  "bundle": "index-c99f524a.js",
+  "built_at": "2026-12-09T09:46:41Z",
+  "note": "SDR TL board + no phoneless blink + AM/PM check-in + Active + PC active chip",
+  "brand": "New Synergy"
 }
