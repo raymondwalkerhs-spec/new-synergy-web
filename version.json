@@ -1,6 +1,6 @@
 {
-  "bundle": "index-c99f524a.js",
-  "built_at": "2026-12-09T09:46:41Z",
-  "note": "SDR TL board + no phoneless blink + AM/PM check-in + Active + PC active chip",
+  "bundle": "index-ffd9ab85.js",
+  "built_at": "2026-12-09T10:01:14Z",
+  "note": "SDR breaks via campaign_break_* like ACA; never reopen/clear active sessions",
   "brand": "New Synergy"
 }
