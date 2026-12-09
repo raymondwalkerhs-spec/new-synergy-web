@@ -1,8 +1,7 @@
 {
-  "bundle": "index-44b74a67.js",
-  "built_at": "2026-12-09T10:24:50Z",
-  "note": "FIX: do not wipe portal_closed on every tick. Hidden!=closed. Published SPA route pages.",
+  "buildId": "0.1.0-20261209-20261209103442",
+  "builtAt": "2026-12-09T10:34:42.000Z",
+  "bundle": "index-1227816f.js",
   "brand": "New Synergy",
-  "bust": "1796811890",
   "routes_published": 52
 }
