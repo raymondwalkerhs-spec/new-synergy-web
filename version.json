@@ -1,1 +1,6 @@
-{"buildId":"0.1.0-20261203223550-20261209004238","builtAt":"2026-12-09T00:42:56.639Z","brand":"New Synergy"}
+{
+  "buildId": "0.1.0-20261203223550-20261209004238",
+  "builtAt": "2026-12-09T09:15:54Z",
+  "brand": "New Synergy",
+  "note": "Fix SDR Check in canLocate ReferenceError"
+}
