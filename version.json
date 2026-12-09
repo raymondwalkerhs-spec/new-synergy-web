@@ -1,11 +1,7 @@
 {
-  "bundle": "index-059a741d.js",
-  "built_at": "2026-12-09T10:20:39Z",
-  "note": "AGREED: Portal closed = tab CLOSED only. Not tab hidden. Not idle. v3 clear today.",
+  "bundle": "index-0c3f013b.js",
+  "built_at": "2026-12-09T10:23:43Z",
+  "note": "Portal closed NEVER from tab-hidden. Label Not tab-hidden. Cache-bust query on script.",
   "brand": "New Synergy",
-  "kill_old": [
-    "index-ffd9ab85.js",
-    "index-e14135a9.js",
-    "index-36f03d22.js"
-  ]
+  "bust": "1796811823"
 }
