@@ -2,7 +2,7 @@
   "buildId": "0.1.0-20261203223550-20261209004238",
   "builtAt": "2026-12-09T09:15:54Z",
   "brand": "New Synergy",
-  "note": "SDR Check in \u2192 Board presence + TL-only Board",
-  "built_at": "2026-12-09T09:34:13Z",
-  "bundle": "index-2c3008ce.js"
+  "note": "Hotfix: unique helper names (site was down); SDR no-phone blink off; TL board",
+  "bundle": "index-79d5fa57.js",
+  "built_at": "2026-12-09T09:41:34Z"
 }
