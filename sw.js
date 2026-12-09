@@ -44,5 +44,3 @@ self.addEventListener('notificationclick', (event) => {
     if (self.clients.openWindow) await self.clients.openWindow(href)
   })())
 })
-
-/* cache-bust 20261209170409 */
