@@ -1,6 +1,6 @@
 {
-  "bundle": "index-e14135a9.js",
-  "built_at": "2026-12-09T10:15:00Z",
-  "note": "Portal closed = tab closed only (not tab hidden/idle); breaks via campaign_break_*",
+  "bundle": "index-36f03d22.js",
+  "built_at": "2026-12-09T10:20:00Z",
+  "note": "SDR today only: clear local Portal closed; promote local break to live Board; portal closed=tab close",
   "brand": "New Synergy"
 }
