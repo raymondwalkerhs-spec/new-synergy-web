@@ -45,4 +45,4 @@ self.addEventListener('notificationclick', (event) => {
   })())
 })
 
-/* cache-bust 20261209103442 */
+/* cache-bust 20261209104235 */
