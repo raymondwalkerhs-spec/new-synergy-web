@@ -1,6 +1,6 @@
 {
-  "bundle": "index-ffd9ab85.js",
-  "built_at": "2026-12-09T10:01:14Z",
-  "note": "SDR breaks via campaign_break_* like ACA; never reopen/clear active sessions",
+  "bundle": "index-e14135a9.js",
+  "built_at": "2026-12-09T10:15:00Z",
+  "note": "Portal closed = tab closed only (not tab hidden/idle); breaks via campaign_break_*",
   "brand": "New Synergy"
 }
