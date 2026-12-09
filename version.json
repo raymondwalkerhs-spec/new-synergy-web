@@ -1,7 +1,8 @@
 {
-  "bundle": "index-0c3f013b.js",
-  "built_at": "2026-12-09T10:23:43Z",
-  "note": "Portal closed NEVER from tab-hidden. Label Not tab-hidden. Cache-bust query on script.",
+  "bundle": "index-44b74a67.js",
+  "built_at": "2026-12-09T10:24:50Z",
+  "note": "FIX: do not wipe portal_closed on every tick. Hidden!=closed. Published SPA route pages.",
   "brand": "New Synergy",
-  "bust": "1796811823"
+  "bust": "1796811890",
+  "routes_published": 52
 }
